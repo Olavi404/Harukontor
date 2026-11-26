@@ -1,3 +1,27 @@
+# BranchBank API
+
+Educational banking REST API with accounts, transfers, central-bank integration, authentication and background retry processing.
+
+## Technology stack
+
+Python 3.12, FastAPI, SQLAlchemy, PostgreSQL, HTTPX, PyJWT, Docker Compose, pytest.
+
+## Getting started
+
+Copy `.env.example` to `.env`, configure the required values, then run `docker compose up --build`. Local API: `http://localhost:8081`.
+
+## Testing
+
+`pytest -q`; existing GitHub Actions CI also checks Python syntax.
+
+## Scope and limitations
+
+Educational banking simulation; not a production financial service. The README lists a hosted Swagger URL; availability has not been verified.
+
+---
+
+## Original project documentation (Estonian / English)
+
 # BranchBank25 API (Keskpanga integreeritud)
 
 Täielik harukontori API implementatsioon vastavalt Branch Bank OpenAPI-le:
